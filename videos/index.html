@@ -1,70 +1,105 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>CRM de TastePerú · el flujo completo (11 videos)</title>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM de TastePerú: cómo funciona</title>
 <style>
-body{margin:0;background:#F3EFE7;color:#0A0A0A;font-family:"Open Sans",system-ui,"Segoe UI",sans-serif}
-header{max-width:1080px;margin:0 auto;padding:28px 18px 6px}
-.sobre{font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:#F041B9}
-header h1{font-size:28px;margin:6px 0 0} header p{margin:8px 0 0;color:#5F5A55;line-height:1.5}
-.barra{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.btn{border:0;border-radius:999px;padding:9px 16px;font-weight:700;font-size:14px;cursor:pointer;background:#fff;border:1px solid #E3D9C8}
-.btn.lima{background:#A5E406;border-color:#A5E406}
-main{max-width:1080px;margin:0 auto;padding:12px 18px 60px;display:grid;gap:20px}
-article{background:#fff;border-radius:20px;padding:16px;box-shadow:0 10px 26px rgba(10,10,10,.07)}
-.cab{display:flex;gap:12px;align-items:flex-start;margin-bottom:10px}
-.n{flex:none;width:42px;height:42px;border-radius:50%;background:#0A0A0A;color:#A5E406;display:grid;place-items:center;font-weight:800;font-size:16px}
-h2{font-size:18px;margin:2px 0 4px} .cab p{margin:0;color:#5F5A55;line-height:1.45;font-size:14px} .cab p.d{margin-top:4px;font-weight:700;color:#0A0A0A}
-.estado{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:99px;background:#F3EFE7;color:#5F5A55;vertical-align:middle}
-.estado.gusta{background:#EEF8D2;color:#3F6200} .estado.cambiar{background:#FDE6F5;color:#B0167F}
-video{width:100%;border-radius:14px;background:#0A0A0A;display:block}
-.opinion{display:flex;gap:10px;align-items:flex-start;margin-top:12px;flex-wrap:wrap}
-.opinion button{border-radius:999px;padding:8px 14px;font-weight:700;border:1px solid #E3D9C8;background:#fff;cursor:pointer}
-.opinion button.g.on{background:#A5E406;border-color:#A5E406} .opinion button.c.on{background:#F041B9;border-color:#F041B9;color:#fff}
-.opinion textarea{flex:1;min-width:240px;min-height:44px;border-radius:14px;border:1px solid #E3D9C8;padding:10px 12px;font:inherit;font-size:14px;resize:vertical}
-#aviso{display:none;position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#0A0A0A;color:#A5E406;padding:10px 18px;border-radius:999px;font-weight:700}
-</style></head><body>
-<div style="max-width:980px;margin:12px auto 0;padding:10px 14px;border-radius:10px;background:#fff7e6;border:1px solid #f0d9a8;font:14px/1.45 'Open Sans',Arial,sans-serif;color:#5a4a1f">Versión 1 (26 de noviembre de 2026). Los videos 5, 6 y 11 muestran el cobro de antes: desde el 27 de noviembre Limo registra la reserva sola en la web y el equipo confirma los Yape y transferencias por WhatsApp. Esos videos se rehacen con el flujo nuevo.</div>
-
-<header><div class="sobre">— Videos guía · para la gerencia —</div>
-<h1>CRM de TastePerú · el flujo completo</h1>
-<p>Once videos cortos, en orden: del primer mensaje del cliente por WhatsApp al cobro. Grabados con el CRM <b>local</b> (base de prueba);
-Mercado Pago, Stripe, WhatsApp y el cerebro de Limo eran de prueba, pero las respuestas de Limo que se ven son las reales de producción.
-Clientes de ejemplo inventados.</p>
-<div class="barra"><button class="btn lima" id="copiar">Copiar comentarios</button><button class="btn" id="limpiar">Borrar mis opiniones</button></div></header>
-<main id="lista"></main><div id="aviso"></div>
-<script>
-const DATOS = [{"clave": "p01", "n": "1", "titulo": "Paso 1 · El CRM en un minuto", "linea": "El menú (Dashboard, Chats, Embudo, Entrenamiento, Configuración), los tres roles (administrador, gerente, ventas) y Limo, la asistente con IA que atiende el WhatsApp.", "quien": "Todos · el mapa del CRM", "archivo": "paso-01-el-crm-en-un-minuto.mp4", "dur": "1:48"}, {"clave": "p02", "n": "2", "titulo": "Paso 2 · Limo atiende y muestra el catálogo", "linea": "«Hola buenas noches, ¿qué tours tienen?» → el catálogo completo por categoría, con USD y soles, y el enlace de la web. Un saludo no es un pedido de horario.", "quien": "Limo · en Chats", "archivo": "paso-02-limo-atiende-y-muestra-el-catalogo.mp4", "dur": "1:54"}, {"clave": "p03", "n": "3", "titulo": "Paso 3 · Limo cotiza y pregunta lo importante", "linea": "Tarifa según el tamaño del grupo ($80 → $75), la ficha con enlace y PDF, la alergia (cuántos y qué tan severa), corrige la fecha y da opciones numeradas; «una tarde para 6 amigos» y la política de cancelación en inglés.", "quien": "Limo · en Chats", "archivo": "paso-03-limo-cotiza-y-pregunta-lo-importante.mp4", "dur": "2:00"}, {"clave": "p04", "n": "4", "titulo": "Paso 4 · Reservar en la web primero", "linea": "Limo manda el enlace de la web ya lleno (experiencia, personas, idioma); en la web el cliente elige el día y el horario, ve el total y paga con tarjeta (USD), Mercado Pago o Yape (soles) o deja el adelanto; la confirmación le llega al correo.", "quien": "Limo manda el enlace · el cliente reserva en la web", "archivo": "paso-04-reservar-en-la-web-primero.mp4", "dur": "1:56"}, {"clave": "p05", "n": "5", "titulo": "Paso 5 · Link de pago si no puede pagar en la web", "linea": "Limo pide el día y si son peruanas, resume y manda el link de Mercado Pago por S/ 526 (en dólares sería Stripe). El monto lo calcula el sistema con las tarifas de la web, no Limo.", "quien": "Limo · el sistema calcula el monto", "archivo": "paso-05-link-de-pago-si-no-puede-en-la-web.mp4", "dur": "2:04"}, {"clave": "p06", "n": "6", "titulo": "Paso 6 · El cliente paga", "linea": "El aviso de Mercado Pago llega al instante (webhook firmado; respaldo cada 2 min): Limo agradece, «Pago recibido», oportunidad «Confirmado» y el chat pasa al vendedor con lo que falta (registrar la venta en el panel de la web); campana.", "quien": "El cliente paga · el CRM se entera solo", "archivo": "paso-06-el-cliente-paga.mp4", "dur": "2:01"}, {"clave": "p07", "n": "7", "titulo": "Paso 7 · El vendedor en Chats", "linea": "Derivación con el resumen de Limo (tour privado de 15, fuera de horario: «mañana desde las 09:00»), «Limo sugiere» + Insertar, respuestas rápidas, «Link de pago» desde el chat (monto libre), notas, devolver el chat a Limo y Tomar control.", "quien": "El vendedor · en Mis chats", "archivo": "paso-07-el-vendedor-en-chats.mp4", "dur": "2:11"}, {"clave": "p08", "n": "8", "titulo": "Paso 8 · El embudo", "linea": "Etapas nuevo → calificado → cotizado → pago pendiente → confirmado (y perdido con motivo); cómo se mueven solas con Limo y los links de pago; el historial de cada oportunidad.", "quien": "Todos · Embudo (ventas ve el suyo)", "archivo": "paso-08-el-embudo.mp4", "dur": "1:50"}, {"clave": "p09", "n": "9", "titulo": "Paso 9 · Entrenar a Limo", "linea": "Reglas, tono, documentos (Conocimiento), promociones y «Probar Limo» (no envía nada); los DOS interruptores: Limo encendida en general (Entrenamiento) y Limo por número (Configuración › Números).", "quien": "Administrador y gerente · Entrenamiento", "archivo": "paso-09-entrenar-a-limo.mp4", "dur": "1:56"}, {"clave": "p10", "n": "10", "titulo": "Paso 10 · Configuración", "linea": "Números de WhatsApp (QR, Limo por número, reparto), Catálogo (copia de la web), Empresa (política de cancelación real y horario del equipo), Usuarios y permisos, Respuestas rápidas.", "quien": "El administrador (la gerente ve una parte)", "archivo": "paso-10-configuracion.mp4", "dur": "1:51"}, {"clave": "p11", "n": "11", "titulo": "Paso 11 · Cobros", "linea": "Configuración › Cobros: Mercado Pago (soles) y Stripe (dólares) con clave de solo escritura, el webhook con firma, el interruptor de Limo y los últimos links. La web de tours ignora estos cobros.", "quien": "Solo el administrador · Configuración › Cobros", "archivo": "paso-11-cobros.mp4", "dur": "2:00"}];
-const CLAVE = "videos-crm-tasteperu-flujo";
-let opiniones = JSON.parse(localStorage.getItem(CLAVE) || "{}");
-const guardar = () => localStorage.setItem(CLAVE, JSON.stringify(opiniones));
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function estado(o) { return o.voto === "g" ? '<span class="estado gusta">Me gusta</span>' : o.voto === "c" ? '<span class="estado cambiar">Cambiar</span>' : ""; }
-function pintar() {
-  document.getElementById("lista").innerHTML = DATOS.map((d) => { const o = opiniones[d.clave] || {};
-    return `<article data-c="${d.clave}"><div class="cab"><span class="n">${d.n}</span><div><h2>${esc(d.titulo)} <span class="est">${estado(o)}</span></h2>
-      <p>${esc(d.linea)}</p><p class="d">${d.dur} · ${esc(d.quien)}</p></div></div>
-      <video controls playsinline preload="metadata" src="${d.archivo}"></video>
-      <div class="opinion"><button class="g ${o.voto === "g" ? "on" : ""}" data-v="g">Me gusta</button><button class="c ${o.voto === "c" ? "on" : ""}" data-v="c">Cambiar</button>
-      <textarea placeholder="¿Qué cambiarías en este video? (minuto y qué)">${esc(o.texto || "")}</textarea></div></article>`; }).join("");
-}
-document.getElementById("lista").addEventListener("click", (e) => {
-  const b = e.target.closest(".opinion button"); if (!b) return;
-  const art = b.closest("article"); const c = art.dataset.c; opiniones[c] = opiniones[c] || {};
-  opiniones[c].voto = opiniones[c].voto === b.dataset.v ? null : b.dataset.v; guardar();
-  art.querySelectorAll(".opinion button").forEach((x) => x.classList.toggle("on", x.dataset.v === opiniones[c].voto));
-  art.querySelector(".est").innerHTML = estado(opiniones[c]);
-});
-document.getElementById("lista").addEventListener("input", (e) => {
-  if (e.target.tagName !== "TEXTAREA") return; const c = e.target.closest("article").dataset.c;
-  opiniones[c] = opiniones[c] || {}; opiniones[c].texto = e.target.value; guardar();
-});
-function aviso(t) { const a = document.getElementById("aviso"); a.textContent = t; a.style.display = "block"; setTimeout(() => (a.style.display = "none"), 2200); }
-document.getElementById("copiar").addEventListener("click", async () => {
-  const lineas = DATOS.map((d) => { const o = opiniones[d.clave] || {}; if (!o.voto && !(o.texto || "").trim()) return null;
-    const v = o.voto === "g" ? "Me gusta" : o.voto === "c" ? "Cambiar" : "Comentario";
-    return `- ${d.titulo}: ${v}${(o.texto || "").trim() ? " — " + o.texto.trim() : ""}`; }).filter(Boolean);
-  const texto = lineas.length ? "Videos CRM TastePerú (flujo completo):\n" + lineas.join("\n") : "Videos CRM TastePerú (flujo completo): sin comentarios.";
-  try { await navigator.clipboard.writeText(texto); aviso("Comentarios copiados"); } catch { prompt("Copia el texto:", texto); }
-});
-document.getElementById("limpiar").addEventListener("click", () => { if (!confirm("¿Borrar todas tus opiniones de esta página?")) return; opiniones = {}; guardar(); pintar(); });
-pintar();
-</script></body></html>
+@font-face{font-family:'Open Sans';src:url(recursos/fuentes/opensans-latin.woff2) format('woff2');font-weight:300 800;font-display:swap}
+@font-face{font-family:'Open Sans';src:url(recursos/fuentes/opensans-latinext.woff2) format('woff2');font-weight:300 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF}
+:root{--verde:#A5E406;--verde2:#5E8A00;--tinta:#0A0A0A;--crema:#F3EFE7;--gris:#6B6560}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Open Sans','Segoe UI',system-ui,sans-serif;background:var(--crema);color:var(--tinta);-webkit-font-smoothing:antialiased}
+header{background:var(--tinta);color:#fff;padding:36px 20px 30px}
+header .c,main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:800}
+h1 b{color:var(--verde)}
+.para{margin-top:10px;font-size:15px;font-weight:600;color:var(--verde)}
+.intro{margin-top:14px;font-size:16px;line-height:1.55;color:#E8E4DD}
+main{padding:22px 16px 50px}
+article{background:#fff;border-radius:18px;padding:18px 18px 16px;margin-bottom:18px;box-shadow:0 8px 24px rgba(10,10,10,.06)}
+h2{font-size:19px;line-height:1.3;font-weight:800;display:flex;gap:10px;align-items:flex-start}
+h2 .n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--verde);display:grid;place-items:center;font-size:15px;margin-top:-2px}
+article p{margin:8px 0 12px;font-size:15px;line-height:1.5;color:var(--gris)}
+article .d{color:var(--verde2);font-weight:700;white-space:nowrap}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#000}
+footer{text-align:center;font-size:13px;color:var(--gris);padding:0 16px 34px}
+</style>
+</head>
+<body>
+<header><div class="c">
+  <h1>CRM de <b>TastePerú</b>: cómo funciona</h1>
+  <p class="para">Para Álvaro · 27 de noviembre de 2026</p>
+  <p class="intro">Trece videos cortos, en orden, del primer mensaje del cliente por WhatsApp hasta el cobro. Vas a ver cómo Limo atiende y
+  cierra la venta sola, cómo se confirman los pagos por Yape con un SI o un NO desde el WhatsApp del administrador, y cómo queda el CRM, más simple.</p>
+</div></header>
+<main>
+  <article>
+    <h2><span class="n">1</span>El CRM en un minuto</h2>
+    <p>Qué hay en el menú, quién usa cada parte y qué hace Limo: atiende el WhatsApp y cierra la venta sola. <span class="d">· 1:47</span></p>
+    <video controls preload="none" playsinline poster="01-el-crm-en-un-minuto.jpg" src="01-el-crm-en-un-minuto.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">2</span>Limo atiende y muestra el catálogo</h2>
+    <p>El catálogo completo en segundos, la ficha con su PDF del itinerario y los idiomas del tour: español o inglés. <span class="d">· 1:49</span></p>
+    <video controls preload="none" playsinline poster="02-limo-atiende-y-muestra-el-catalogo.jpg" src="02-limo-atiende-y-muestra-el-catalogo.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">3</span>Limo cotiza con los cupos y horarios reales</h2>
+    <p>Solo ofrece horas con cupo de la web, no cobra dentro del plazo mínimo y explica el privado: tarifa por persona más un cargo fijo por el grupo. <span class="d">· 1:55</span></p>
+    <video controls preload="none" playsinline poster="03-limo-cotiza-con-cupos-y-horarios-reales.jpg" src="03-limo-cotiza-con-cupos-y-horarios-reales.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">4</span>Los datos de la reserva y el recojo</h2>
+    <p>Antes de cobrar, Limo junta nombre, correo, acompañantes, alergias, términos y permiso de fotos; con la ubicación dice si hay recojo y cuánto cuesta. <span class="d">· 1:36</span></p>
+    <video controls preload="none" playsinline poster="04-datos-de-la-reserva-y-recojo.jpg" src="04-datos-de-la-reserva-y-recojo.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">5</span>Pagar en la web, primero</h2>
+    <p>Lo primero que ofrece Limo siempre es la web: el enlace ya va lleno con el tour, la fecha y las personas. <span class="d">· 1:37</span></p>
+    <video controls preload="none" playsinline poster="05-pagar-en-la-web-primero.jpg" src="05-pagar-en-la-web-primero.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">6</span>El link de pago: la reserva entra sola</h2>
+    <p>Si no puede en la web: link de Mercado Pago en soles o de Stripe en dólares. Paga y la reserva entra sola, con su código y los boletos en PDF; varios tours, una reserva por tour. <span class="d">· 1:46</span></p>
+    <video controls preload="none" playsinline poster="06-el-link-de-pago.jpg" src="06-el-link-de-pago.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">7</span>Yape, Plin o transferencia: SI o NO desde el WhatsApp del administrador</h2>
+    <p>El cliente manda la captura; al WhatsApp del administrador le llega con un texto corto y responde SI o NO. Con SI la reserva entra sola; con NO, el chat pasa a un asesor. <span class="d">· 2:15</span></p>
+    <video controls preload="none" playsinline poster="07-yape-plin-o-transferencia.jpg" src="07-yape-plin-o-transferencia.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">8</span>Montos distintos: de menos, de más y el saldo</h2>
+    <p>El mínimo para reservar es el % de reserva de la web; si paga de menos recibe otro link; si paga de más pasa a un asesor; el saldo se paga después; cada pago por separado. <span class="d">· 2:05</span></p>
+    <video controls preload="none" playsinline poster="08-montos-distintos.jpg" src="08-montos-distintos.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">9</span>El vendedor en Chats</h2>
+    <p>Cuándo Limo pasa el chat a un asesor (privado, a medida, grupos de más de 10, reclamos y pagos rechazados), el resumen de Limo, la tarjeta de pago y la ficha › Pagos. <span class="d">· 1:39</span></p>
+    <video controls preload="none" playsinline poster="09-el-vendedor-en-chats.jpg" src="09-el-vendedor-en-chats.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">10</span>El embudo</h2>
+    <p>Cada cliente en su etapa: nuevo, calificado, cotizado, pago pendiente y confirmado. Se mueven solos con lo que pasa en el chat. <span class="d">· 1:24</span></p>
+    <video controls preload="none" playsinline poster="10-el-embudo.jpg" src="10-el-embudo.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">11</span>Entrenar a Limo</h2>
+    <p>Las reglas (con la nueva de derivación), el conocimiento, las promociones, «Probar Limo» sin enviar nada y el interruptor general. <span class="d">· 1:32</span></p>
+    <video controls preload="none" playsinline poster="11-entrenar-a-limo.jpg" src="11-entrenar-a-limo.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">12</span>Configuración: empresa, números, usuarios y avisador</h2>
+    <p>Los datos de la empresa y sus políticas, los números de WhatsApp con Limo y el reparto, los usuarios y permisos, y el avisador de bloqueos. <span class="d">· 1:25</span></p>
+    <video controls preload="none" playsinline poster="12-configuracion.jpg" src="12-configuracion.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">13</span>Cobros: cuentas, avisos de pagos, Mercado Pago y Stripe</h2>
+    <p>Las pasarelas (Mercado Pago en soles, Stripe en dólares), las cuentas de Yape, Plin y bancos, y la lista «Avisos de pagos» que confirma por WhatsApp. <span class="d">· 1:42</span></p>
+    <video controls preload="none" playsinline poster="13-cobros.jpg" src="13-cobros.mp4"></video>
+  </article>
+</main>
+<footer>Clientes y datos de ejemplo, inventados. Grabado en un entorno de prueba: no se tocó la operación real.</footer>
+</body>
+</html>
