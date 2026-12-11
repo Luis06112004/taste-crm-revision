@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web de TastePerú: costos y fotos al cliente</title>
+<style>
+@font-face{font-family:'Open Sans';src:url(fuentes/opensans-latin.woff2) format('woff2');font-weight:300 800;font-display:swap}
+@font-face{font-family:'Open Sans';src:url(fuentes/opensans-latinext.woff2) format('woff2');font-weight:300 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1EFF}
+:root{--verde:#A5E406;--verde2:#5E8A00;--tinta:#0A0A0A;--crema:#F3EFE7;--gris:#6B6560}
+*{box-sizing:border-box;margin:0}
+body{font-family:'Open Sans','Segoe UI',system-ui,sans-serif;background:var(--crema);color:var(--tinta);-webkit-font-smoothing:antialiased}
+header{background:var(--tinta);color:#fff;padding:36px 20px 30px}
+header .c,main{max-width:760px;margin:0 auto}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.15;font-weight:800}
+h1 b{color:var(--verde)}
+.para{margin-top:10px;font-size:15px;font-weight:600;color:var(--verde)}
+.intro{margin-top:14px;font-size:16px;line-height:1.55;color:#E8E4DD}
+main{padding:22px 16px 50px}
+article{background:#fff;border-radius:18px;padding:18px 18px 16px;margin-bottom:18px;box-shadow:0 8px 24px rgba(10,10,10,.06)}
+h2{font-size:19px;line-height:1.3;font-weight:800;display:flex;gap:10px;align-items:flex-start}
+h2 .n{flex:none;min-width:30px;padding:0 6px;height:30px;border-radius:15px;background:var(--verde);display:grid;place-items:center;font-size:15px;margin-top:-2px}
+article p{margin:8px 0 12px;font-size:15px;line-height:1.5;color:var(--gris)}
+article .d{color:var(--verde2);font-weight:700;white-space:nowrap}
+video{display:block;width:100%;aspect-ratio:16/9;border-radius:12px;background:#000}
+footer{text-align:center;font-size:13px;color:var(--gris);padding:0 16px 34px}
+</style>
+</head>
+<body>
+<header><div class="c">
+  <h1>Web de <b>TastePerú</b>: costos y fotos al cliente</h1>
+  <p class="para">10 de diciembre de 2026</p>
+  <p class="intro">Tres videos cortos. El 1: los costos de cada tour, anotados por los guías y revisados por el equipo. El 2A y el 2B: dos propuestas para mandarle al cliente sus fotos y videos cuando todos los guías cierran: A, los archivos por WhatsApp; B, un correo con el enlace a una página para verlos y descargarlos. Son dos propuestas separadas: la web usa una sola.</p>
+</div></header>
+<main>
+  <article>
+    <h2><span class="n">1</span>Costos por tour</h2>
+    <p>Un guía anota todos los costos de su salida; con varios, el equipo reparte los tramos al asignarlos. Todo se junta en «Costos por tour». <span class="d">· 3:00</span></p>
+    <video controls preload="none" playsinline poster="1-costos-por-tour.jpg" src="1-costos-por-tour.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">2A</span>Propuesta A: WhatsApp</h2>
+    <p>Los guías suben fotos y videos; cuando todos cierran, al cliente le llegan solos por WhatsApp, uno por uno. <span class="d">· 1:57</span></p>
+    <video controls preload="none" playsinline poster="2a-propuesta-a-whatsapp.jpg" src="2a-propuesta-a-whatsapp.mp4"></video>
+  </article>
+  <article>
+    <h2><span class="n">2B</span>Propuesta B: enlace por correo</h2>
+    <p>Los guías suben fotos y videos; cuando todos cierran, al cliente le llega solo un correo con el enlace a una página para verlos y descargarlos. <span class="d">· 2:08</span></p>
+    <video controls preload="none" playsinline poster="2b-propuesta-b-enlace.jpg" src="2b-propuesta-b-enlace.mp4"></video>
+  </article>
+</main>
+<footer>Clientes y datos de ejemplo, inventados. Grabado en un entorno de prueba: no se tocó la operación real.</footer>
+</body>
+</html>
